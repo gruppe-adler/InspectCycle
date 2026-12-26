@@ -1,0 +1,35 @@
+Jump between the interaction points of your weapon with a key press while you inspect it. In the unmodded game, you have to find each point with the mouse.
+
+Interaction points are the spots on a weapon that you can use, such as the magazine, the fire mode, the optic or the bayonet.
+
+
+HOW TO USE
+
+- Hold R to inspect your weapon.
+- Press Left Shift + R for the next point or Left Ctrl + R for the previous one. The view turns to the point and selects its action.
+- Use the action as usual. For example, hold F to detach the magazine.
+- Move the mouse to look around freely again.
+
+
+FEATURES
+
+- Works with the points of the weapon, its attachments and its magazine
+- Modded weapons need no extra setup
+- An on-screen hint shows the keys while you inspect
+- You can change both keys in the settings under Equipment
+
+
+GOOD TO KNOW
+
+- Both the server and the players need the mod. Players download it when they join.
+- Only points with an available action are included.
+- Points on the far side of the weapon are skipped. Turn the weapon with R to reach them.
+- There are no default gamepad buttons.
+- When you are not inspecting, both key combinations still reload.
+- No dependencies.
+
+
+LINKS
+
+GitHub: https://github.com/gruppe-adler/InspectCycle
+Gruppe Adler, a German Arma community: https://gruppe-adler.de
